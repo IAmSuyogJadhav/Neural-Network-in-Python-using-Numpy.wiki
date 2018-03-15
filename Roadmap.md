@@ -1,0 +1,2 @@
+-Add a working testing metric to print out test cost and test accuracy on each iteration, correctly.
+-Simplify your code.
